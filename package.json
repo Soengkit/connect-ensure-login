@@ -5,7 +5,7 @@
   "keywords": ["connect", "express", "auth", "authn", "authentication", "login", "session", "passport"],
   "repository": {
     "type": "git",
-    "url": "git://github.com/jaredhanson/connect-ensure-login.git"
+    "url": "git+https://github.com/jaredhanson/connect-ensure-login.git"
   },
   "bugs": {
     "url": "http://github.com/jaredhanson/connect-ensure-login/issues"
